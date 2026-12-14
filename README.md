@@ -20,6 +20,10 @@ Yin DE, Zivich PN, Giganti MJ, Wu D, Edwards JK, Cole SR. "Combining Randomized 
 Postnatal Prophylaxis Against HIV". *Submitted*
 [![medRxiv](https://img.shields.io/badge/medRxiv-2026.10.15.26365628-b31b1b.svg)](https://www.medrxiv.org/content/10.64898/2026.10.15.26365628v1)
 
+### AugmentTrialMisclass
+Cole SR, Zivich PN, Yin DE, Giganti MJ, Westreich D, Edwards JK, Hudgens MG. "Randomized Trials Augmented by 
+Observational Data with Misclassified Outcomes". *Submitted*
+
 ### BridgeComparisonIntro
 Zivich PN, Cole SR, Edwards JK, Shook-Sa BE, Breskin A, and Hudgens MG. "Bridged treatment comparisons: an illustrative
 application in HIV treatment". *American Journal of Epidemiology* 2025; 194(6):1687-1694.
